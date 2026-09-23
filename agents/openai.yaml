@@ -1,0 +1,4 @@
+interface:
+  display_name: "Origin Publication Figures"
+  short_description: "Build traceable figures and editable Origin projects"
+  default_prompt: "Use $origin-publication-figures to turn my data into a publication-ready figure package and an editable Origin project."
